@@ -14,7 +14,8 @@
     "strictNullChecks": false,
     "skipLibCheck": true,
     "noEmitOnError": true,
-    "inlineSources": true
+    "inlineSources": true,
+    "experimentalDecorators": true
   },
   "include": [
     "src/**/*.ts"
