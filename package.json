@@ -28,6 +28,7 @@
   "dependencies": {
     "@lezer/python": "^1.1.19",
     "blessed": "^0.1.81",
+    "gnome-extension-framework": "0.1.0-alpha.5",
     "json5": "^2.2.3",
     "mustache": "^4.2.0",
     "yaml": "^2.9.1"

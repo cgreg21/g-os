@@ -1,6 +1,7 @@
 import {cpSync, existsSync, mkdirSync, rmSync} from 'node:fs';
 import {spawnSync} from 'node:child_process';
 import {buildSync} from 'esbuild';
+import {buildGef} from './build-gef.mjs';
 import {generateConfiguration} from './generate-config.mjs';
 
 generateConfiguration();
@@ -36,6 +37,7 @@ cpSync('widgets', 'dist/widgets', {
 });
 buildSync({entryPoints: ['src/widgets/fluxLanguage.ts'], outfile: 'dist/widgets/fluxLanguage.js',
     bundle: true, format: 'esm', platform: 'neutral', mainFields: ['module', 'main'], target: 'es2022', sourcemap: true});
+buildGef();
 rmSync('dist/widgets/fluxPython.js', {force: true});
 rmSync('dist/widgets/fluxPython.js.map', {force: true});
 mkdirSync('dist/debug', {recursive: true});
